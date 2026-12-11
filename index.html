@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEREN 德仁专业普拉提器材与哑铃力量训练设备产品目录，在线浏览完整 PDF 产品册。">
+  <title>DEREN 德仁 | 专业普拉提与力量训练设备</title>
+  <style>
+    :root {
+      --orange: #c88a62;
+      --orange-dark: #a96c47;
+      --orange-light: #e1b899;
+      --orange-soft: #f7ecdf;
+      --ink: #3d332d;
+      --ink-soft: #7c6e64;
+      --paper: #fbf7f0;
+      --white: #fffdf9;
+      --line: #e9ddd0;
+      --shadow: 0 24px 60px rgba(96, 68, 48, 0.10);
+      --radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(255,255,255,.95) 0, transparent 26%),
+        radial-gradient(circle at 92% 10%, rgba(226,197,169,.28) 0, transparent 30%),
+        var(--paper);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    ::selection { background: var(--orange-light); color: var(--ink); }
+
+    .container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(251, 247, 240, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(169, 108, 71, 0.14);
+    }
+    .nav-wrap {
+      width: min(1180px, calc(100% - 48px));
+      margin-inline: auto;
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; letter-spacing: .04em; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 13px;
+      background: var(--orange);
+      color: #fff;
+      display: grid; place-items: center;
+      font-family: Arial, sans-serif;
+      font-size: 13px; font-style: italic; font-weight: 900;
+      box-shadow: 0 10px 22px rgba(169, 108, 71, .24);
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-text strong { font-family: Arial, sans-serif; font-size: 20px; font-style: italic; }
+    .brand-text span { font-size: 11px; letter-spacing: .4em; color: var(--ink-soft); margin-top: 4px; }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+    .nav-links a { position: relative; padding: 8px 0; transition: color .2s ease; }
+    .nav-links a::after {
+      content: ""; position: absolute; left: 0; right: 100%; bottom: 2px;
+      height: 2px; background: var(--orange); transition: right .25s ease;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+    .nav-links a:hover::after, .nav-links a.active::after { right: 0; }
+    .nav-cta {
+      padding: 11px 18px; border-radius: 999px;
+      background: var(--ink); color: #fff; font-size: 13px; font-weight: 700;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .nav-cta:hover { background: var(--orange); transform: translateY(-2px); }
+    .menu-btn { display: none; border: 0; background: transparent; padding: 8px; cursor: pointer; }
+    .menu-btn span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px 0; border-radius: 2px; }
+
+    /* Hero */
+    .hero { position: relative; min-height: 720px; display: flex; align-items: center; overflow: hidden; background: #f3e9dd; }
+    .hero-media { position: absolute; inset: 0; background: url("assets/img/hero-pilates.jpg") center center / cover no-repeat; opacity: .72; }
+    .hero-media::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(251,247,240,.98) 0%, rgba(251,247,240,.88) 45%, rgba(251,247,240,.30) 100%),
+                  linear-gradient(0deg, rgba(251,247,240,.55), transparent 45%);
+    }
+    .hero-inner { position: relative; z-index: 2; width: min(1180px, calc(100% - 48px)); margin-inline: auto; padding: 110px 0 90px; color: var(--ink); }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 10px; color: var(--orange-dark); font-size: 12px; font-weight: 800; letter-spacing: .22em; }
+    .hero-kicker::before { content: ""; width: 34px; height: 2px; background: var(--orange); }
+    .hero h1 { margin: 22px 0 18px; font-size: clamp(44px, 6.4vw, 84px); line-height: 1.05; letter-spacing: -.03em; font-weight: 900; }
+    .hero h1 em { font-family: Arial, sans-serif; font-style: italic; color: var(--orange-dark); }
+    .hero p { max-width: 590px; margin: 0 0 34px; color: var(--ink-soft); font-size: 17px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 50px; padding: 0 24px; border-radius: 999px;
+      font-size: 14px; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--orange); color: #fff; box-shadow: 0 16px 34px rgba(169,108,71,.24); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 20px 40px rgba(169,108,71,.30); }
+    .btn-ghost { border-color: rgba(61,51,45,.24); color: var(--ink); background: rgba(255,253,249,.66); }
+    .btn-ghost:hover { background: #fffdf9; transform: translateY(-3px); }
+    .btn-dark { background: var(--ink); color: #fff; }
+    .btn-dark:hover { background: var(--orange-dark); transform: translateY(-3px); }
+    .btn-outline { border-color: var(--orange); color: var(--orange-dark); background: transparent; }
+    .btn-outline:hover { background: var(--orange); color: #fff; transform: translateY(-3px); }
+    .hero-note {
+      position: absolute; right: 0; bottom: 72px; z-index: 3;
+      width: 240px; padding: 20px;
+      background: rgba(255,253,249,.95); color: var(--ink); border-radius: 22px;
+      box-shadow: 0 20px 50px rgba(96,68,48,.18);
+    }
+    .hero-note strong { display: block; font-family: Arial, sans-serif; font-size: 26px; font-style: italic; color: var(--orange-dark); line-height: 1; }
+    .hero-note span { display: block; font-size: 12px; color: var(--ink-soft); margin-top: 8px; }
+
+    /* Stats */
+    .stats { background: #f3e7d9; color: var(--ink); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat { padding: 30px 24px; border-right: 1px solid rgba(124,110,100,.16); }
+    .stat:last-child { border-right: 0; }
+    .stat strong { display: block; font-family: Arial, sans-serif; font-size: 34px; font-weight: 900; line-height: 1; color: var(--orange-dark); }
+    .stat span { display: block; font-size: 12px; margin-top: 10px; color: var(--ink-soft); letter-spacing: .06em; }
+
+    /* Sections */
+    .section { padding: 100px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; margin-bottom: 44px; }
+    .eyebrow { color: var(--orange-dark); font-size: 12px; font-weight: 900; letter-spacing: .22em; text-transform: uppercase; }
+    .section h2 { margin: 10px 0 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.15; letter-spacing: -.02em; }
+    .section-head p { max-width: 410px; margin: 0; color: var(--ink-soft); font-size: 15px; }
+    .soft-bg { background: linear-gradient(180deg, #f7efe5 0%, #fbf7f0 100%); }
+
+    /* Category cards */
+    .category-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .category-card {
+      position: relative; overflow: hidden; border-radius: var(--radius);
+      background: var(--white); border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(96,68,48,.05);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .category-card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
+    .category-card .cat-visual { height: 210px; background: #f4ece2; overflow: hidden; }
+    .category-card .cat-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 58%; transition: transform .5s ease; }
+    .category-card:hover .cat-visual img { transform: scale(1.06); }
+    .category-body { padding: 26px; position: relative; }
+    .cat-no { position: absolute; right: 20px; top: -38px; font-family: Arial, sans-serif; font-size: 72px; font-weight: 900; font-style: italic; color: rgba(169,108,71,.12); }
+    .category-body h3 { margin: 0 0 8px; font-size: 22px; }
+    .category-body .en { color: var(--orange-dark); font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+    .category-body p { margin: 12px 0 0; color: var(--ink-soft); font-size: 14px; }
+
+    .strength-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
+    .strength-visual { position: relative; border-radius: 30px; overflow: hidden; box-shadow: var(--shadow); background: var(--white); }
+    .strength-visual img { width: 100%; height: 520px; object-fit: cover; object-position: center 55%; }
+    .strength-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .strength-item {
+      padding: 22px; border-radius: 18px; background: var(--white); border: 1px solid var(--line);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .strength-item:hover { border-color: var(--orange); transform: translateY(-4px); }
+    .strength-item b { display: block; font-family: Arial, sans-serif; color: var(--orange-dark); font-size: 13px; letter-spacing: .08em; }
+    .strength-item strong { display: block; margin: 6px 0; font-size: 17px; }
+    .strength-item span { font-size: 12px; color: var(--ink-soft); }
+
+    /* Products */
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .filter-btn { padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); color: var(--ink-soft); font-size: 13px; font-weight: 700; cursor: pointer; }
+    .filter-btn.active { background: var(--orange); border-color: var(--orange); color: #fff; }
+    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .product-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+      box-shadow: 0 12px 34px rgba(96,68,48,.04); transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
+    .product-card.is-hidden { display: none; }
+    .product-image { height: 250px; background: #f4ece2; overflow: hidden; }
+    .product-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 58%; transition: transform .55s ease; }
+    .product-card:hover .product-image img { transform: scale(1.07); }
+    .product-body { padding: 22px 22px 24px; }
+    .product-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .tag { padding: 4px 9px; border-radius: 999px; background: var(--orange-soft); color: var(--orange-dark); font-size: 11px; font-weight: 800; }
+    .tag.dark { background: #f1ece5; color: var(--ink-soft); }
+    .product-body h3 { margin: 0 0 8px; font-size: 19px; line-height: 1.35; }
+    .product-body p { margin: 0 0 18px; color: var(--ink-soft); font-size: 13px; min-height: 42px; }
+    .product-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .product-meta span { font-size: 12px; color: var(--ink-soft); }
+    .link-arrow { color: var(--orange-dark); font-size: 13px; font-weight: 800; cursor: pointer; border: 0; background: transparent; padding: 0; }
+    .link-arrow:hover { text-decoration: underline; }
+
+    /* Full index */
+    .index-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    details.index-card { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 0 20px; }
+    details.index-card summary { padding: 20px 0; cursor: pointer; font-weight: 800; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    details.index-card summary::-webkit-details-marker { display: none; }
+    details.index-card summary::after { content: "+"; color: var(--orange-dark); font-size: 20px; font-weight: 400; }
+    details.index-card[open] summary::after { content: "−"; }
+    details.index-card ol { margin: 0 0 20px; padding-left: 20px; color: var(--ink-soft); font-size: 12px; }
+    details.index-card li { padding: 3px 0; }
+
+    /* Catalog viewer */
+    .catalog-shell {
+      display: grid; grid-template-columns: 272px minmax(0, 1fr);
+      border-radius: 30px; overflow: hidden; background: var(--white);
+      border: 1px solid var(--line); box-shadow: var(--shadow);
+    }
+    .catalog-side { background: #f4e9dc; color: var(--ink); padding: 24px; display: flex; flex-direction: column; gap: 22px; }
+    .catalog-side h3 { margin: 0; font-size: 18px; }
+    .catalog-tabs { display: flex; flex-direction: column; gap: 10px; }
+    .catalog-tab {
+      display: flex; align-items: center; gap: 12px; text-align: left;
+      width: 100%; padding: 10px; border-radius: 14px;
+      border: 1px solid rgba(124,110,100,.16); background: rgba(255,253,249,.62); color: var(--ink); cursor: pointer;
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .catalog-tab:hover { background: #fffdf9; }
+    .catalog-tab.active { background: var(--orange); border-color: var(--orange); color: #fff; }
+    .catalog-tab img { width: 44px; height: 44px; border-radius: 9px; object-fit: cover; flex: 0 0 auto; }
+    .catalog-tab strong { display: block; font-size: 13px; }
+    .catalog-tab span { display: block; font-size: 11px; color: var(--ink-soft); margin-top: 2px; }
+    .catalog-tab.active span { color: rgba(255,255,255,.78); }
+    .chapter-title { font-size: 10px; font-weight: 800; letter-spacing: .18em; color: var(--ink-soft); }
+    .chapter-list { display: flex; flex-direction: column; gap: 6px; max-height: 380px; overflow-y: auto; padding-right: 4px; }
+    .chapter-btn {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      width: 100%; padding: 10px 12px; border-radius: 10px; cursor: pointer;
+      border: 1px solid rgba(124,110,100,.14); background: rgba(255,253,249,.55); color: var(--ink-soft);
+      font-size: 12px; text-align: left; transition: background .2s ease, border-color .2s ease;
+    }
+    .chapter-btn:hover { background: #fffdf9; }
+    .chapter-btn.active { background: #fffdf9; border-color: var(--orange); color: var(--ink); }
+    .chapter-btn span { color: var(--orange-dark); font-family: Arial, sans-serif; font-size: 11px; }
+    .catalog-tip { margin-top: auto; padding: 14px; border-radius: 12px; background: rgba(255,253,249,.58); color: var(--ink-soft); font-size: 11px; line-height: 1.6; }
+    .catalog-main { display: flex; flex-direction: column; min-width: 0; }
+    .catalog-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+    .catalog-toolbar .status { font-size: 12px; color: var(--ink-soft); }
+    .catalog-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .icon-btn { padding: 8px 12px; border-radius: 9px; border: 1px solid var(--line); background: var(--white); color: var(--ink); font-size: 12px; font-weight: 700; cursor: pointer; }
+    .icon-btn:hover { border-color: var(--orange); color: var(--orange-dark); }
+    .catalog-frame-wrap { height: 720px; background: #ece4d9; }
+    .catalog-frame-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .catalog-shell.is-fullscreen { position: fixed; inset: 20px; z-index: 300; border-radius: 22px; }
+    .catalog-shell.is-fullscreen .catalog-frame-wrap { height: calc(100vh - 94px); }
+    body.no-scroll { overflow: hidden; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 56px; align-items: center; }
+    .about-visual { border-radius: 30px; overflow: hidden; box-shadow: var(--shadow); position: relative; }
+    .about-visual img { width: 100%; height: 460px; object-fit: cover; }
+    .about-badge { position: absolute; left: 22px; bottom: 22px; padding: 14px 18px; border-radius: 14px; background: rgba(255,253,249,.94); color: var(--ink); font-size: 12px; font-weight: 800; letter-spacing: .08em; box-shadow: 0 12px 30px rgba(96,68,48,.16); }
+    .about-copy p { color: var(--ink-soft); font-size: 15px; }
+    .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+    .value { padding: 20px; border-radius: 16px; background: var(--white); border: 1px solid var(--line); }
+    .value b { display: block; font-family: Arial, sans-serif; font-size: 22px; color: var(--orange-dark); }
+    .value span { font-size: 12px; color: var(--ink-soft); }
+
+    /* Contact */
+    .contact-band {
+      display: grid; grid-template-columns: 1fr 180px; gap: 44px; align-items: center;
+      padding: 48px; border-radius: 32px; background: #f3e7d9; color: var(--ink); border: 1px solid var(--line);
+    }
+    .contact-band h2 { color: var(--ink); }
+    .contact-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 30px; margin-top: 26px; }
+    .contact-item span { display: block; color: var(--ink-soft); font-size: 11px; letter-spacing: .12em; margin-bottom: 4px; }
+    .contact-item strong { font-size: 14px; line-height: 1.5; }
+    .qr-card { background: var(--white); color: var(--ink); padding: 16px; border-radius: 20px; text-align: center; border: 1px solid var(--line); }
+    .qr-card img { width: 100%; border-radius: 10px; }
+    .qr-card p { margin: 10px 0 0; font-size: 11px; color: var(--ink-soft); }
+
+    footer { padding: 28px 0; color: var(--ink-soft); font-size: 12px; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+    @media (max-width: 980px) {
+      .nav-links { display: none; position: absolute; top: 74px; left: 0; right: 0; background: var(--paper); padding: 18px 24px 24px; flex-direction: column; align-items: stretch; gap: 8px; border-bottom: 1px solid var(--line); }
+      .nav-links.open { display: flex; }
+      .nav-cta { display: none; }
+      .menu-btn { display: block; }
+      .hero-note { display: none; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid rgba(124,110,100,.16); }
+      .category-grid, .product-grid, .index-grid { grid-template-columns: repeat(2, 1fr); }
+      .strength-layout, .about-grid { grid-template-columns: 1fr; }
+      .catalog-shell { grid-template-columns: 1fr; }
+      .catalog-side { padding: 20px; }
+      .chapter-list { flex-direction: row; overflow-x: auto; max-height: none; }
+      .chapter-btn { min-width: 140px; }
+      .catalog-tip { display: none; }
+      .catalog-frame-wrap { height: 620px; }
+    }
+
+    @media (max-width: 640px) {
+      .container, .nav-wrap, .hero-inner { width: min(100% - 32px, 1180px); }
+      .section { padding: 70px 0; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 14px; }
+      .hero { min-height: 640px; }
+      .hero h1 { font-size: 42px; }
+      .hero p { font-size: 15px; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .stat { padding: 22px 18px; }
+      .stat strong { font-size: 27px; }
+      .category-grid, .product-grid, .index-grid, .strength-list, .value-grid, .contact-list { grid-template-columns: 1fr; }
+      .product-image { height: 220px; }
+      .catalog-toolbar { align-items: flex-start; flex-direction: column; }
+      .catalog-frame-wrap { height: 520px; }
+      .contact-band { grid-template-columns: 1fr; padding: 30px 22px; }
+      .qr-card { width: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="DEREN 首页">
+        <span class="brand-mark">DR</span>
+        <span class="brand-text"><strong>DEREN</strong><span>德仁健身器材</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#series">产品系列</a>
+        <a href="#products">精选产品</a>
+        <a href="#catalog">在线目录</a>
+        <a href="#about">关于德仁</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+      <a class="nav-cta" href="#catalog">查看完整目录</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="打开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="hero-kicker">PROFESSIONAL FITNESS EQUIPMENT</span>
+        <h1>让每一次训练<br>都更有<em>DEREN</em>力量</h1>
+        <p>德州德仁健身器材有限公司专注普拉提器材与力量训练设备的研发、生产与销售。实木、铝合金、多功能三大普拉提系列，搭配完整哑铃与力量训练产品线，为专业场馆提供稳定可靠的器械选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">探索产品 <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#catalog">在线翻阅目录</a>
+        </div>
+        <div class="hero-note">
+          <strong>82 + 33</strong>
+          <span>页完整产品目录已嵌入本网页，支持按章节快速跳转。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="企业数据">
+      <div class="container stats-grid">
+        <div class="stat"><strong>2018</strong><span>公司成立年份</span></div>
+        <div class="stat"><strong>60+</strong><span>产品出口国家与地区</span></div>
+        <div class="stat"><strong>10,000+</strong><span>服务国内健身机构</span></div>
+        <div class="stat"><strong>37 + 28</strong><span>普拉提与哑铃产品编号</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="series">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">01 / PILATES COLLECTION</span>
+            <h2>普拉提器材三大系列</h2>
+          </div>
+          <p>从经典实木到轻量化铝合金，再到多元化训练设备，覆盖工作室、健身房与专业训练场景。</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card reveal">
+            <div class="cat-visual"><img src="assets/img/product-gh88.jpg" alt="DEREN 实木系列普拉提核心床" loading="lazy"></div>
+            <div class="category-body"><span class="cat-no">01</span><span class="en">SOLID WOOD SERIES</span><h3>实木系列</h3><p>产品编号 01–21。进口枫木、红橡木与橡胶木框架，提供标准核心床、半高架、凯迪拉克及折叠款。</p></div>
+          </article>
+          <article class="category-card reveal">
+            <div class="cat-visual"><img src="assets/img/product-aluminum.jpg" alt="DEREN 铝合金系列普拉提核心床" loading="lazy"></div>
+            <div class="category-body"><span class="cat-no">02</span><span class="en">ALUMINUM ALLOY SERIES</span><h3>铝合金系列</h3><p>产品编号 22–28。铝合金主体结构，兼顾轻盈、耐用与多档调节，适合高频商业使用。</p></div>
+          </article>
+          <article class="category-card reveal">
+            <div class="cat-visual"><img src="assets/img/product-k99.jpg" alt="DEREN 多功能系列凯迪拉克床" loading="lazy"></div>
+            <div class="category-body"><span class="cat-no">03</span><span class="en">MULTI-PURPOSE SERIES</span><h3>多功能系列</h3><p>产品编号 29–37。凯迪拉克床、Wunda Chair、梯桶、壁挂单元、脊柱矫正器与配件色卡。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-bg">
+      <div class="container strength-layout">
+        <div class="strength-visual reveal"><img src="assets/img/dumbbell-rack.jpg" alt="DEREN 哑铃与力量训练设备" loading="lazy"></div>
+        <div class="reveal">
+          <span class="eyebrow">02 / STRENGTH COLLECTION</span>
+          <h2>哑铃与力量训练产品线</h2>
+          <p style="color:var(--ink-soft);margin:16px 0 28px;">从注塑哑铃、可调节哑铃到专业杠铃、壶铃、训练架与配件，DEREN 为力量训练空间提供系统化器材配置。</p>
+          <div class="strength-list">
+            <div class="strength-item"><b>01–10</b><strong>哑铃与杠铃片系列</strong><span>十二边哑铃、双孔/四孔杠铃片、包胶杠铃片等</span></div>
+            <div class="strength-item"><b>11–20</b><strong>可调节与杠铃系列</strong><span>可调节哑铃、曲杆直杆、奥林匹克杠铃与棒铃</span></div>
+            <div class="strength-item"><b>21–26</b><strong>女士哑铃与训练配件</strong><span>小方片可调哑铃、软式哑铃、壶铃、训练凳与腹肌板</span></div>
+            <div class="strength-item"><b>27–28</b><strong>哑铃架系列</strong><span>多层木质哑铃架与落地式收纳架</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">03 / FEATURED PRODUCTS</span>
+            <h2>精选产品</h2>
+          </div>
+          <p>以下产品图片与型号均取自您提供的原始目录。点击“在目录中查看”可跳转至对应 PDF 页面。</p>
+        </div>
+        <div class="filter-bar reveal" role="group" aria-label="产品筛选">
+          <button class="filter-btn active" type="button" data-filter="all">全部产品</button>
+          <button class="filter-btn" type="button" data-filter="pilates">普拉提器材</button>
+          <button class="filter-btn" type="button" data-filter="strength">哑铃与力量</button>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-gh88.jpg" alt="GH88-Reformer 实木核心床" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">实木系列</span><span class="tag dark">NO. 01</span></div>
+              <h3>GH88-Reformer</h3>
+              <p>进口枫木框架，经典单体核心床结构，适用于基础与进阶普拉提训练。</p>
+              <div class="product-meta"><span>目录第 9 页</span><button class="link-arrow" type="button" data-goto="9" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-gh88-tower.jpg" alt="GH88-S800-Reformer With Half Tower" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">实木系列</span><span class="tag dark">NO. 02</span></div>
+              <h3>GH88-S800-Reformer With Half Tower</h3>
+              <p>核心床结合半高架结构，拓展悬吊与阻力训练动作组合。</p>
+              <div class="product-meta"><span>目录第 11 页</span><button class="link-arrow" type="button" data-goto="11" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-cadillac.jpg" alt="GH88-S700-Cadillac Reformer" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">实木系列</span><span class="tag dark">NO. 03</span></div>
+              <h3>GH88-S700-Cadillac Reformer</h3>
+              <p>凯迪拉克床与核心床一体化设计，提供全方位支撑与悬挂训练空间。</p>
+              <div class="product-meta"><span>目录第 13 页</span><button class="link-arrow" type="button" data-goto="13" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-aluminum.jpg" alt="F6001-Aluminum Reformer" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">铝合金系列</span><span class="tag dark">NO. 22</span></div>
+              <h3>F6001-Aluminum Reformer</h3>
+              <p>铝合金主体框架，结构轻盈稳定，适合高强度商业场馆使用。</p>
+              <div class="product-meta"><span>目录第 51 页</span><button class="link-arrow" type="button" data-goto="51" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-k99.jpg" alt="K99-F-Cadillac" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">多功能系列</span><span class="tag dark">NO. 29</span></div>
+              <h3>K99-F-Cadillac</h3>
+              <p>多功能凯迪拉克训练床，配备吊具与可调框架，适合丰富课程编排。</p>
+              <div class="product-meta"><span>目录第 65 页</span><button class="link-arrow" type="button" data-goto="65" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="pilates">
+            <div class="product-image"><img src="assets/img/product-wunda.jpg" alt="W77-F-Wunda Chair" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">多功能系列</span><span class="tag dark">NO. 31</span></div>
+              <h3>W77-F-Wunda Chair</h3>
+              <p>经典 Wunda Chair 结构，小巧占地，强化核心控制与肢体协调训练。</p>
+              <div class="product-meta"><span>目录第 69 页</span><button class="link-arrow" type="button" data-goto="69" data-goto-catalog="pilates">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="strength">
+            <div class="product-image"><img src="assets/img/dumbbell-12side.jpg" alt="12-Sided Dumbbell 十二边哑铃" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">哑铃系列</span><span class="tag dark">MODEL DB-F1101</span></div>
+              <h3>12-Sided Dumbbell</h3>
+              <p>铸铁芯外层 PU 包胶，十二边防滚动设计，覆盖多档重量配置。</p>
+              <div class="product-meta"><span>目录第 4 页</span><button class="link-arrow" type="button" data-goto="4" data-goto-catalog="dumbbell">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="strength">
+            <div class="product-image"><img src="assets/img/dumbbell-adjustable.jpg" alt="Plate-Loaded Adjustable Dumbbell" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">可调节系列</span><span class="tag dark">圆杆 / 直杆</span></div>
+              <h3>Plate-Loaded Adjustable Dumbbell</h3>
+              <p>可更换配重片设计，一付哑铃覆盖多档训练重量，节省场馆收纳空间。</p>
+              <div class="product-meta"><span>目录第 15 页</span><button class="link-arrow" type="button" data-goto="15" data-goto-catalog="dumbbell">在目录中查看 →</button></div>
+            </div>
+          </article>
+          <article class="product-card reveal" data-type="strength">
+            <div class="product-image"><img src="assets/img/dumbbell-rack.jpg" alt="Dumbbell Rack 哑铃架" loading="lazy"></div>
+            <div class="product-body">
+              <div class="product-tags"><span class="tag">收纳系列</span><span class="tag dark">NO. 27</span></div>
+              <h3>Dumbbell Rack</h3>
+              <p>多层木质哑铃收纳架，结构稳固，适合哑铃区整齐陈列与快速取用。</p>
+              <div class="product-meta"><span>目录第 32 页</span><button class="link-arrow" type="button" data-goto="32" data-goto-catalog="dumbbell">在目录中查看 →</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-bg">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">04 / PRODUCT INDEX</span>
+            <h2>目录产品索引</h2>
+          </div>
+          <p>点击展开查看原版目录中的产品编号与名称。完整参数、尺寸与图片请以在线 PDF 目录为准。</p>
+        </div>
+        <div class="index-grid">
+          <details class="index-card reveal" open>
+            <summary>实木系列 Solid Wood Series · 01–21</summary>
+            <ol>
+              <li>GH88-Reformer</li><li>GH88-S800-Reformer With Half Tower</li><li>GH88-S700-Cadillac Reformer</li>
+              <li>A88-Reformer</li><li>YDL-H88-Reformer</li><li>YDL-S800-Reformer With Half Tower</li>
+              <li>YDL-S700-Cadillac Reformer</li><li>HG-H88-Reformer</li><li>H88-F-Reformer (Maple)</li>
+              <li>H88-X-Reformer (Rubber Wood)</li><li>H88-Reformer (Red Oak)</li><li>H88-Reformer (Marble pattern design)</li>
+              <li>H88-Reformer (Maple wood with beech wood combination)</li><li>CH88-Reformer (Fully Detachable)</li>
+              <li>H88-S800-Reformer With Half Tower</li><li>H88-S700-Cadillac Reformer</li>
+              <li>Z88-F-Folding Reformer (Universal Wheels)</li><li>Z88-F-Folding Reformer (Basic)</li>
+              <li>Z88-X-Folding Reformer (Rubber Wood)</li><li>WG-H8-Full Track Reformer</li><li>TM88-F-Reformer</li>
+            </ol>
+          </details>
+          <details class="index-card reveal">
+            <summary>铝合金系列 Aluminum Alloy Series · 22–28</summary>
+            <ol>
+              <li>F6001-Aluminum Reformer</li><li>F6001-HMG-Aluminum Reformer</li>
+              <li>F6001-S800-Reformer With Half Tower</li><li>F6004-Aluminum Folding Reformer</li>
+              <li>F6004-PRO-Aluminum Folding Reformer</li><li>F6005-Aluminum Reformer</li>
+              <li>WG-F6001-Full Track Reformer</li>
+            </ol>
+          </details>
+          <details class="index-card reveal">
+            <summary>多功能系列 Multi-Purpose Series · 29–37</summary>
+            <ol>
+              <li>K99-F-Cadillac</li><li>GH-K99-Cadillac</li><li>W77-F-Wunda Chair</li>
+              <li>CW77-Wunda Chair (Fully Detachable)</li><li>T66-F-Ladder Barrel</li>
+              <li>HG-T66-F-Ladder Barrel</li><li>B44-F-Pilates Wall Unit</li>
+              <li>J55-F-Spine Corrector</li><li>Product Accessories</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">05 / ONLINE CATALOG</span>
+            <h2>在线产品目录</h2>
+          </div>
+          <p>两份 PDF 原版目录已直接嵌入网页。选择目录后，可从左侧章节快速跳转到指定页面。</p>
+        </div>
+        <div class="catalog-shell reveal" id="catalogShell">
+          <aside class="catalog-side">
+            <h3>选择目录</h3>
+            <div class="catalog-tabs">
+              <button class="catalog-tab active" type="button" data-catalog-tab="pilates">
+                <img src="assets/img/cover-pilates.jpg" alt="普拉提器材目录封面">
+                <span><strong>普拉提器材目录</strong><span>82 页 · Pilates Equipment</span></span>
+              </button>
+              <button class="catalog-tab" type="button" data-catalog-tab="dumbbell">
+                <img src="assets/img/cover-dumbbell.jpg" alt="哑铃产品目录封面">
+                <span><strong>哑铃产品目录</strong><span>33 页 · Dumbbell List</span></span>
+              </button>
+            </div>
+            <div class="chapter-title">快速跳转 / CHAPTERS</div>
+            <div class="chapter-list" id="chapterList"></div>
+            <div class="catalog-tip">若当前浏览器不支持内嵌 PDF，请点击工具栏中的“新窗口打开”查看原版目录。</div>
+          </aside>
+          <div class="catalog-main">
+            <div class="catalog-toolbar">
+              <div class="status" id="catalogStatus">正在显示：普拉提器材目录 · 第 1 页</div>
+              <div class="catalog-actions">
+                <a class="icon-btn" id="openPdfBtn" href="assets/pdf/DEREN-Pilates-Equipment-Catalog.pdf" target="_blank" rel="noopener">新窗口打开</a>
+                <a class="icon-btn" id="downloadPdfBtn" href="assets/pdf/DEREN-Pilates-Equipment-Catalog.pdf" download>下载 PDF</a>
+                <button class="icon-btn" id="fullscreenBtn" type="button">全屏阅读</button>
+              </div>
+            </div>
+            <div class="catalog-frame-wrap">
+              <iframe id="catalogFrame" src="assets/pdf/DEREN-Pilates-Equipment-Catalog.pdf#page=1" title="DEREN 产品目录 PDF 阅读器"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-bg" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img src="assets/img/factory.jpg" alt="德州德仁健身器材有限公司厂区" loading="lazy">
+          <div class="about-badge">DEZHOU DEREN FITNESS EQUIPMENT CO., LTD.</div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">06 / ABOUT DEREN</span>
+          <h2>专注健身器材，服务全球训练空间</h2>
+          <p>德州德仁健身器材有限公司成立于 2018 年，是一家集研发、生产、销售于一体的综合型健身器材企业。公司位于山东德州宁津县，拥有完善的生产流程与先进生产设备。</p>
+          <p>产品线涵盖普拉提器材、动感单车、划船机、跑步机、哑铃、奥林匹克杠铃等，广泛应用于健身房、瑜伽馆、企业健身中心和专业训练场所。产品已出口至美国、日本、韩国、德国、意大利等 60 多个国家和地区。</p>
+          <div class="value-grid">
+            <div class="value"><b>Quality</b><span>质量优先</span></div>
+            <div class="value"><b>Customer</b><span>客户优先</span></div>
+            <div class="value"><b>Service</b><span>完善服务</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div>
+            <span class="eyebrow" style="color:var(--orange-dark);">07 / CONTACT</span>
+            <h2>获取更多产品与报价信息</h2>
+            <div class="contact-list">
+              <div class="contact-item"><span>电话 / TEL</span><strong>+86-15624435222</strong></div>
+              <div class="contact-item"><span>邮箱 / E-MAIL</span><strong>deren@derenpilates.com</strong></div>
+              <div class="contact-item"><span>地址 / ADDRESS</span><strong>188m East of Liaoche St &amp; Husu Rd, Ningjin, Dezhou, Shandong, China.</strong></div>
+              <div class="contact-item"><span>在线目录 / CATALOG</span><strong>普拉提器材目录 · 哑铃产品目录</strong></div>
+            </div>
+          </div>
+          <div class="qr-card">
+            <img src="assets/img/contact-qr.jpg" alt="DEREN 联系二维码">
+            <p>扫码咨询产品与采购</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 DEREN Fitness Equipment. 产品介绍网页示例。</span>
+      <span>内容来源：DEREN PIlates Equipment Catalog / Deren Dumbbell List</span>
+    </div>
+  </footer>
+
+  <script>
+    const catalogs = {
+      pilates: {
+        name: "普拉提器材目录",
+        file: "assets/pdf/DEREN-Pilates-Equipment-Catalog.pdf",
+        chapters: [
+          { page: 1, label: "封面" },
+          { page: 3, label: "品牌介绍" },
+          { page: 6, label: "公司简介" },
+          { page: 7, label: "产品总目录" },
+          { page: 9, label: "实木系列 · 01" },
+          { page: 13, label: "凯迪拉克床 · 03" },
+          { page: 29, label: "红橡木核心床 · 11" },
+          { page: 41, label: "折叠核心床 · 17" },
+          { page: 51, label: "铝合金系列 · 22" },
+          { page: 57, label: "折叠铝合金床 · 25" },
+          { page: 63, label: "多功能系列 · 29" },
+          { page: 69, label: "Wunda Chair · 31" },
+          { page: 73, label: "梯桶 · 33" },
+          { page: 81, label: "配件与色卡" }
+        ]
+      },
+      dumbbell: {
+        name: "哑铃产品目录",
+        file: "assets/pdf/DEREN-Dumbbell-List.pdf",
+        chapters: [
+          { page: 1, label: "封面" },
+          { page: 3, label: "产品目录" },
+          { page: 4, label: "十二边哑铃 · 01" },
+          { page: 9, label: "新型哑铃 · 06" },
+          { page: 15, label: "可调节哑铃 · 11" },
+          { page: 22, label: "杠铃系列 · 17" },
+          { page: 28, label: "女士哑铃 · 23" },
+          { page: 29, label: "壶铃 · 24" },
+          { page: 30, label: "训练凳 · 25" },
+          { page: 32, label: "哑铃架 · 27" }
+        ]
+      }
+    };
+
+    let currentCatalog = "pilates";
+    const frame = document.getElementById("catalogFrame");
+    const chapterList = document.getElementById("chapterList");
+    const status = document.getElementById("catalogStatus");
+    const openBtn = document.getElementById("openPdfBtn");
+    const downloadBtn = document.getElementById("downloadPdfBtn");
+    const fullscreenBtn = document.getElementById("fullscreenBtn");
+    const shell = document.getElementById("catalogShell");
+
+    function renderChapters() {
+      const data = catalogs[currentCatalog];
+      chapterList.innerHTML = data.chapters.map((c, i) =>
+        '<button class="chapter-btn' + (i === 0 ? ' active' : '') + '" type="button" data-page="' + c.page + '">' +
+        '<span style="color:inherit">' + c.label + '</span><span>P' + c.page + '</span></button>'
+      ).join("");
+      chapterList.querySelectorAll(".chapter-btn").forEach(btn => {
+        btn.addEventListener("click", () => goToPage(Number(btn.dataset.page)));
+      });
+    }
+
+    function goToPage(page) {
+      const data = catalogs[currentCatalog];
+      frame.src = data.file + "#page=" + page;
+      status.textContent = "正在显示：" + data.name + " · 第 " + page + " 页";
+      chapterList.querySelectorAll(".chapter-btn").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.page) === page);
+      });
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function switchCatalog(key) {
+      if (!catalogs[key]) return;
+      currentCatalog = key;
+      document.querySelectorAll(".catalog-tab").forEach(tab => {
+        tab.classList.toggle("active", tab.dataset.catalogTab === key);
+      });
+      const data = catalogs[key];
+      frame.src = data.file + "#page=1";
+      status.textContent = "正在显示：" + data.name + " · 第 1 页";
+      openBtn.href = data.file;
+      downloadBtn.href = data.file;
+      downloadBtn.setAttribute("download", key === "pilates" ? "DEREN-Pilates-Equipment-Catalog.pdf" : "DEREN-Dumbbell-List.pdf");
+      renderChapters();
+    }
+
+    document.querySelectorAll(".catalog-tab").forEach(tab => {
+      tab.addEventListener("click", () => switchCatalog(tab.dataset.catalogTab));
+    });
+
+    document.querySelectorAll("[data-goto]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.gotoCatalog || currentCatalog;
+        if (key !== currentCatalog) switchCatalog(key);
+        goToPage(Number(btn.dataset.goto));
+      });
+    });
+
+    fullscreenBtn.addEventListener("click", () => {
+      const active = shell.classList.toggle("is-fullscreen");
+      document.body.classList.toggle("no-scroll", active);
+      fullscreenBtn.textContent = active ? "退出全屏" : "全屏阅读";
+    });
+
+    // Product filtering
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".product-card").forEach(card => {
+          card.classList.toggle("is-hidden", filter !== "all" && card.dataset.type !== filter);
+        });
+      });
+    });
+
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // Active nav highlight
+    const sections = Array.from(document.querySelectorAll("main section[id]"));
+    const navAnchors = Array.from(navLinks.querySelectorAll("a"));
+    window.addEventListener("scroll", () => {
+      const y = window.scrollY + 140;
+      let activeId = "";
+      sections.forEach(section => {
+        if (section.offsetTop <= y) activeId = section.id;
+      });
+      navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + activeId));
+    }, { passive: true });
+
+    renderChapters();
+  </script>
+</body>
+</html>
